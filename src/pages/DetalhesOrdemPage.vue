@@ -17,8 +17,8 @@ import { ref, onMounted } from 'vue'
 import { useRoute } from 'vue-router'
 import StatusBadge from '../components/StatusBadge.vue'
 import type { Ordem } from '@/interfaces/Ordem'
-import Veiculo from '@/interfaces/Veiculo'
-import Cliente from '@/interfaces/Cliente'
+import type Veiculo from '@/interfaces/Veiculo'
+import type Cliente from '@/interfaces/Cliente'
 
 // TODO: Importe getOrdemById, getVeiculoById e getClienteById
 // do arquivo de serviços.
@@ -28,9 +28,9 @@ const route = useRoute()
 // Variáveis reativas inicializadas como null.
 // O v-if do template usará esses valores para controlar
 // o que é exibido enquanto os dados estão sendo carregados.
-const ordem   = ref<Ordem   | null>(null)
-const veiculo = ref<Veiculo | null>(null)
-const cliente = ref<Cliente | null>(null)
+const ordem   = ref({} as Ordem)
+const veiculo = ref({} as Veiculo)
+const cliente = ref({} as Cliente)
 
 // TODO: Use onMounted para buscar os dados da ordem usando o id da rota.
 // O id está disponível em route.params.id.
@@ -40,9 +40,7 @@ async function buscarDadosOrdem() {
     
 }
 
-onMounted(async () => {
-  // IMPLEMENTE AQUI
-})
+onMounted(buscarDadosOrdem)
 
 // TODO: Implemente a função que converte a data
 // do formato AAAA-MM-DD para DD/MM/AAAA.

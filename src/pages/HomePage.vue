@@ -7,6 +7,7 @@
       um para cada status: 'Aguardando', 'Em andamento' e 'Concluído'.
       Cada card deve mostrar o nome do status e a quantidade de ordens
       naquele status, usando a função 'contarPorStatus'.
+      https://getbootstrap.com/docs/5.3/layout/grid/#example
     -->
   </div>
 </template>

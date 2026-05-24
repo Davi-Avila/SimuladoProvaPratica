@@ -1,4 +1,4 @@
-import { createRouter, createWebHistory, RouteLocation } from 'vue-router'
+import { createRouter, createWebHistory } from 'vue-router'
 import HomePage from '../pages/HomePage.vue'
 import OrdensPage from '../pages/OrdensPage.vue'
 import NovaOrdemPage from '../pages/NovaOrdemPage.vue'
@@ -10,6 +10,7 @@ import DetalhesOrdemPage from '../pages/DetalhesOrdemPage.vue'
 //   '/ordens'       → OrdensPage
 //   '/ordens/nova'  → NovaOrdemPage
 //   '/ordens/:id'   → DetalhesOrdemPage  (:id é um parâmetro dinâmico)
+// https://router.vuejs.org/guide/#Creating-the-router-instance
 
 const router = createRouter({
   history: createWebHistory(),

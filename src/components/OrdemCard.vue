@@ -13,12 +13,11 @@
 
 <script setup lang="ts">
 import StatusBadge from './StatusBadge.vue'
-import type { OrdemEnriquecida } from '@/interfaces/Ordem'
+import type { OrdemDetalhes } from '@/interfaces/Ordem'
 
-// TODO: Declare a prop 'ordem' do tipo OrdemEnriquecida usando defineProps.
-const props = defineProps({
-
-})
+// TODO: Declare a prop 'ordem' do tipo OrdemDetalhes usando defineProps.
+// https://vuejs.org/api/sfc-script-setup.html#type-only-props-emit-declarations
+const props = defineProps()
 
 // TODO: Implemente a função que converte a data
 // do formato AAAA-MM-DD para DD/MM/AAAA.

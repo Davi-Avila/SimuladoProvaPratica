@@ -15,6 +15,9 @@
         O formulário deve chamar a função 'salvar' ao ser submetido
         (@submit.prevent="salvar").
         Inclua também um botão "Cancelar" que volte para /ordens.
+        https://getbootstrap.com/docs/5.3/forms/overview/#overview
+        https://getbootstrap.com/docs/5.3/forms/form-control/
+        https://getbootstrap.com/docs/5.3/forms/select/
       -->
     </div>
   </div>
@@ -24,7 +27,7 @@
 import { ref, onMounted } from 'vue'
 import { useRouter } from 'vue-router'
 import type Veiculo from '@/interfaces/Veiculo'
-import { Ordem } from '@/interfaces/Ordem'
+import type { Ordem } from '@/interfaces/Ordem'
 
 // TODO: Importe getVeiculos e postOrdem do arquivo de serviços.
 

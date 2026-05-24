@@ -7,7 +7,7 @@ export interface Ordem {
   dataAbertura: string
 }
 
-export interface OrdemEnriquecida extends Ordem {
+export interface OrdemDetalhes extends Ordem {
   placa: string
   modelo: string
 }

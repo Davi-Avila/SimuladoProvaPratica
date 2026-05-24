@@ -21,11 +21,11 @@
 <script setup lang="ts">
 import { ref, onMounted } from 'vue'
 import OrdemCard from '../components/OrdemCard.vue'
-import type { OrdemEnriquecida } from '@/interfaces/Ordem'
+import type { OrdemDetalhes } from '@/interfaces/Ordem'
 
 // TODO: Importe getOrdens e getVeiculos do arquivo de serviços.
 
-const ordens = ref<OrdemEnriquecida[]>([])
+const ordens = ref<OrdemDetalhes[]>([])
 
 // TODO: Use onMounted para buscar ordens e veículos da API.
 // Após obter os dois arrays, combine-os para que cada ordem tenha

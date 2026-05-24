@@ -93,7 +93,7 @@ que permite:
 |-------------------|-------------------------------------------------------|
 | `NavBar.vue`      | Barra de navegação presente em todas as páginas       |
 | `OrdemCard.vue`   | Card que exibe o resumo de uma ordem na listagem      |
-| `StatusBadge.vue` | Badge colorido que exibe o status da ordem            |
+| `StatusBadge.vue` | Badge que exibe o status da ordem                     |
 
 ---
 
@@ -145,8 +145,10 @@ vitoriacar/
 │   ├── services/
 │   │   └── api.ts
 │   ├── router/
-│   │   └── index.ts
-│   ├── types/
+│   │   ├── Cliente.ts
+│   │   ├── Ordem.ts
+│   │   └── Veiculo.ts
+│   ├── interfaces/
 │   │   └── index.ts
 │   ├── App.vue
 │   └── main.ts
