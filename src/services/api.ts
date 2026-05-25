@@ -14,8 +14,9 @@ const api = axios.create({
 // Use os tipos importados para tipar o retorno de cada requisição.
 
 // Retorna todas as ordens de serviço
-export function getOrdens() {
-  // IMPLEMENTE AQUI
+export async function getOrdens() {
+  const response = await api.get('/ordens')
+  return response.data
 }
 
 // Retorna uma ordem de serviço pelo id

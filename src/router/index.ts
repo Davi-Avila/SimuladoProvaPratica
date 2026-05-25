@@ -15,7 +15,10 @@ import DetalhesOrdemPage from '../pages/DetalhesOrdemPage.vue'
 const router = createRouter({
   history: createWebHistory(),
   routes: [
-    // IMPLEMENTE AS ROTAS AQUI
+    {
+      path: '/',
+      component: HomePage
+    }
   ]
 })
 
