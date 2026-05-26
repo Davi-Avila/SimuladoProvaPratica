@@ -18,6 +18,18 @@ const router = createRouter({
     {
       path: '/',
       component: HomePage
+    },
+    {
+      path: '/ordens',
+      component: OrdensPage
+    },
+    {
+      path: '/ordens/nova',
+      component: NovaOrdemPage
+    },
+    {
+      path: '/ordens/:id',
+      component: DetalhesOrdemPage
     }
   ]
 })

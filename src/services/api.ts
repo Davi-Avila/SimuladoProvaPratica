@@ -20,29 +20,34 @@ export async function getOrdens() {
 }
 
 // Retorna uma ordem de serviço pelo id
-export function getOrdemById(id: string | number) {
-  // IMPLEMENTE AQUI
+export  async function getOrdemById(id: string | number) {
+  const response = await api.get<Ordem>(`/ordens/${id}`)
+  return response.data
 }
 
 // Retorna todos os veículos
-export function getVeiculos() {
-  // IMPLEMENTE AQUI
+export async function getVeiculos() {
+  const response = await api.get<Veiculo[]>('/veiculos')
+  return response.data
 }
 
 // Retorna um veículo pelo id
-export function getVeiculoById(id: number) {
-  // IMPLEMENTE AQUI
+export async function getVeiculoById(id: number) {
+  const response = await api.get<Veiculo>(`/veiculos/${id}`)
+  return response.data
 }
 
 // Retorna um cliente pelo id
-export function getClienteById(id: number) {
-  // IMPLEMENTE AQUI
+export async function getClienteById(id: number) {
+  const response = await api.get<Cliente>(`/clientes/${id}`)
+  return response.data
 }
 
 // Cadastra uma nova ordem de serviço.
 // 'ordem' é o objeto com os dados a serem enviados (sem o campo 'id').
 // Dica: Omit<Ordem, 'id'> é um tipo TypeScript que representa
 // a interface Ordem sem o campo 'id'.
-export function postOrdem(ordem: Omit<Ordem, 'id'>) {
-  // IMPLEMENTE AQUI
+export async function postOrdem(ordem: Omit<Ordem, 'id'>): Promise<Ordem>{
+  const response = await api.post<Ordem>('/ordens', ordem)
+  return response.data  
 }
